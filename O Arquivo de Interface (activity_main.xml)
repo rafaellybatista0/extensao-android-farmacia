@@ -1,0 +1,35 @@
+<?versão xml="1.0" codificação="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent"
+ android:layout_height="match_parent"
+ android:orientação="vertical"
+ android:preenchimento="20dp"
+ android:fundo="#F5F5F5">
+
+ <Visualização de texto
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Gestão Móvel - Farmácia Vida e Saúde"
+ android:textSize="18sp"
+ android:textStyle="negrito"
+ android:textColor="#2C3E50"
+ android:layout_gravity="centro"
+ android:layout_marginBottom="24dp"/>
+
+ <ListView
+ android:id="@+id/listViewEstoque"
+ android:layout_width="match_parent"
+ android:layout_height="0dp"
+ android:layout_weight="1"
+ andróide:divisor="#DCDCDC"
+ android:dividerHeight="1dp" />
+
+ <Visualização de texto
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:text="Projeto de Extensão ADS - 2026"
+ android:gravidade="centro"
+ android:textSize="12sp"
+ android:layout_marginTop="10dp"
+ android:textColor="#7F8C8D"/>
+</LinearLayout>
