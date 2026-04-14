@@ -1,0 +1,34 @@
+pacote com.exemplo.farmaciaconectada
+
+importar android.os.Bundle
+importar android.widget.ArrayAdapter
+importar android.widget.ListView
+importar android.widget.Toast
+importar androidx.appcompat.app.AppCompatActivity
+
+/* * Projeto de Extensão: Programação para Dispositivos Móveis
+ * Objetivo: Gestão de Estoque e Alertas para Comércio Local
+ */
+classe MainActivity: AppCompatActivity() {
+ substituir diversidade emCreate(savedInstanceState: Bundle?) {
+ super.onCreate(savedInstanceState)
+ setContentView(R.layout.activity_main)
+
+ val listView = findViewById<ListView>(R.id.listViewEstoque)
+
+ // Simulação de Banco de Dados local para o projeto de extensão
+ val dadosEstoque = arrayOf(
+ "💊 Losartana 50mg - 8 un. (REPOSIÇÃO NECESSÁRIA)",
+ "💊 Dipirona 500mg - 45 un. (OK)",
+ "💊 Omeprazol 20mg - 12 un. (ATENÇÃO)",
+ "💊 Amoxicilina 500mg - 3 un. (ESTOQUE CRÍTICO)",
+ "💊 Simeticona Gotas - 20 un. (OK)"
+        )
+
+ val adapter = ArrayAdapter(this, android.R.layout.simple_list_item_1, dadosEstoque)
+ listView.adapter = adaptador
+
+ // Feedback visual imediato (Simulação de Notificação Push)
+ Toast.makeText(this, "Sistema Mobile Ativo: Verificando Alertas...", Toast.LENGTH_LONG).show()
+    }
+}
