@@ -1,0 +1,20 @@
+# 📱 Projeto de Extensão: Gestão Farmacêutica Mobile (Android)
+
+Este projeto foi desenvolvido como parte da atividade de extensão fazer curso **Análise e Desenvolvimento de Sistemas (ADS)**.
+
+## 🚀 Objetivo
+Resolver o problema de falta de mobilidade e controle de estoque manual na **Farmácia Vida & Saúde**, permitindo que o gerente monitore itens críticos em tempo real em um dispositivo Android.
+
+## 🛠️ Tecnologias Utilizadas
+- **Linguagem:** Kotlin
+- **Ambiente:** Estúdio Android
+- **Interface:** Layouts XML
+- **Conceitos:** Ciclo de vida de Atividades, ListViews e Notificações (Toast).
+
+## 📋 Funcionalidades
+- Lista automatizada de medicamentos.
+- Identificação visual de novos críticos de estoque.
+- Simulação de notificações push para o gestor.
+
+## 📸 Evidências
+O código e como capturas de tela contidas neste repositório comprado a aplicação prática dos conhecimentos de programação para dispositivos móveis na comunidade local.
